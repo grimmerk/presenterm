@@ -1,3 +1,11 @@
+# v0.16.1-osc8.1 - 2026-07-18
+
+Unofficial fork build of v0.16.1 that adds clickable terminal hyperlinks.
+
+## New features
+
+* Render markdown links as clickable OSC 8 terminal hyperlinks (showing only the label, like a GitHub markdown preview) when the terminal supports them, falling back to the previous inline `label (url)` rendering otherwise. HTML/PDF exports emit real `<a href>` anchors. Set `FORCE_HYPERLINK=1`/`0` to override detection.
+
 # v0.16.1 - 2026-02-19
 
 ## New features
